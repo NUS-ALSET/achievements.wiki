@@ -14,6 +14,11 @@
 
 ## Working features:
 Login:
+![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-02-26%20at%204.36.53%20PM.png)
+
+Side drawer:
+![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-02-26%20at%204.22.39%20PM.png)
+
 
 
 
