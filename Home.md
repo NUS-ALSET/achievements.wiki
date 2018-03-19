@@ -6,9 +6,9 @@
 3. Make sure you have yarn installed on your system. (For Mac: `brew install yarn`)
 4. cd achievements/function. Run 
 `yarn`
-5. cd achievements/. Run yarn start. 
-   Runs the app in the development mode.
-   Open http://localhost:3000 to view it in the browser.
+5. cd achievements/. Run `yarn start`.
+Runs the app in the development mode.
+Open http://localhost:3000 to view it in the browser.
 
 ## Working features:
 Login:
@@ -34,6 +34,9 @@ A student can then go to the cohorts tab and find his/her school's course set up
 
 Once into the course, the students can then see the assignment problems and solve them. 
 ![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-06%20at%201.49.48%20AM.png)
+
+The professor can choose to make answers of students visible to the rest of the students. Here is what a professor sees when inside his/her course(Notice how it is unlike the screenshot above, which students of course see):
+ 
 
 At this point, the project is a starter application with LTI and Google login that users can use to start new LTI Applications. The application can be integrated into Learning Management Systems like Moodle wherein the students/teachers are sent off to the external application (which is lti-starter) and they do not have to log in again. They are logged in using their Moodle credentials. 
 Instructors can create new groups just by logging in from an LMS system or logging in from Google and creating new password-protected groups.  LTI users will be able to join these groups automatically by login in via LTI or by logging in with Google, going to the URL for a group, and entering in a password. 
