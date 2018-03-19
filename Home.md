@@ -35,11 +35,10 @@ A student can then go to the cohorts tab and find his/her school's course set up
 Once into the course, the students can then see the assignment problems and solve them. 
 ![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-06%20at%201.49.48%20AM.png)
 
-The professor can choose to make answers of students visible to the rest of the students. Here is what a professor sees when inside his/her course(Notice how it is unlike the screenshot above, which students of course see):
- 
+The professor can choose to make answers of students visible to the rest of the students. Here is what a professor sees when inside his/her course. Notice how it is unlike the screenshot above, which students of course see, the "Edit" tab and the "Instructor View" tab are missing from the students' view.
+![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-19%20at%203.15.00%20PM.png)
+
+In the "Instructor's view" tab, the instructor can see the answers to the text-questions for all students and completion status for other question types. 
 
 At this point, the project is a starter application with LTI and Google login that users can use to start new LTI Applications. The application can be integrated into Learning Management Systems like Moodle wherein the students/teachers are sent off to the external application (which is lti-starter) and they do not have to log in again. They are logged in using their Moodle credentials. 
-Instructors can create new groups just by logging in from an LMS system or logging in from Google and creating new password-protected groups.  LTI users will be able to join these groups automatically by login in via LTI or by logging in with Google, going to the URL for a group, and entering in a password. 
 
---Features to be implemented--
-Users in a group will be able to see the group question and answer it. Owners of the group will be able to see all answers to questions. The answer question GUI simply shows the question and provides a text box to submit an answer.
