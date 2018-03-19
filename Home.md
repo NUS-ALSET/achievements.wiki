@@ -6,7 +6,7 @@
 3. Make sure you have yarn installed on your system. (For Mac: `brew install yarn`)
 4. cd achievements/function. Run 
 `yarn`
-5. cd achievements/. Run `yarn start`.
+5. cd achievements/. Run: `yarn` and then `yarn start`.
 Runs the app in the development mode.
 Open http://localhost:3000 to view it in the browser.
 
