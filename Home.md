@@ -11,11 +11,6 @@ Runs the app in the development mode.
 Open http://localhost:3000 to view it in the browser.
 
 ## For Teachers - Working features:
-
-
-
-
-
 ### 1. Login:
 ![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-02-26%20at%204.36.53%20PM.png)
 
@@ -30,7 +25,16 @@ On the "Courses" tab:
 **Note:** The administration will then make the course public. The administration will also put the course in the right cohort(I will talk about "Cohorts" in a little while). Till the course becomes public, the professor can find his/her course under "My Courses" tab of the "Courses" tab.
 ![](https://github.com/NUS-ALSET/achievements/blob/3fc57a9bb1ca115d3024ff71e967493051a4c87a/Images/Screen%20Shot%202018-04-13%20at%204.58.37%20PM.png)
 Go ahead and "view" the Course and edit it from "Edit" tab inside.
-You can add assignments and edit them from the edit tab.
+You can Add assignments and edit them from the edit tab.
+![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-04-13%20at%205.24.41%20PM.png)
+![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-04-13%20at%205.29.39%20PM.png)
+Assignments that the application currently supports:
+1. Text - Takes in small text answers.
+2. Enter Code Combat Profile.
+3. Complete Code Combat level/number of levels.
+4. Problems on a Path.
+
+Add Assignments, share the deep link(Link to your course from the URL bar) with your students and they can go right ahead and solve the problem.
 
 
 
