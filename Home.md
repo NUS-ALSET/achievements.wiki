@@ -25,17 +25,9 @@ Open http://localhost:3000 to view it in the browser.
 ### 3. Add a new Course to enroll your class:
 Head on to the courses tab from the side drawer
 
-There are cohorts like "2018 National Coding Championships - Junior", "2018 National Coding Championships - Senior", "2018 National Coding Championships - Primary" etc. An instructor can enroll their school to a Cohort. This is how to do it:
- 
-
-
-
-
-When a professor wants to have students of his/her class participate in a championship, he/she will create a course on the application.
-To add a course:
-1. On the "Courses" tab:
+On the "Courses" tab:
 ![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-05%20at%205.26.10%20PM.png)
-2. The administration will then make the course public. The administration will also put the course in the right cohort.
+**Note:** The administration will then make the course public. The administration will also put the course in the right cohort(I will talk about "Cohorts" in a little while).
 
 A student can then go to the cohorts tab and find his/her school's course set up by the professor. To enroll, the student will have to put in the password provided by the professor. 
 ![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-06%20at%201.47.02%20AM.png)
@@ -51,3 +43,24 @@ In the "Instructor's view" tab, the instructor can see the answers to the text-q
 
 At this point, the project is a starter application with LTI and Google login that users can use to start new LTI Applications. The application can be integrated into Learning Management Systems like Moodle wherein the students/teachers are sent off to the external application (which is lti-starter) and they do not have to log in again. They are logged in using their Moodle credentials. 
 
+
+
+
+
+
+
+
+
+
+
+
+###########################################
+There are cohorts like "2018 National Coding Championships - Junior", "2018 National Coding Championships - Senior", "2018 National Coding Championships - Primary" etc. An instructor can enroll their school to a Cohort. This is how to do it:
+ 
+
+
+
+
+When a professor wants to have students of his/her class participate in a championship, he/she will create a course on the application.
+To add a course:
+1.
