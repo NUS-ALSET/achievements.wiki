@@ -27,7 +27,23 @@ Head on to the courses tab from the side drawer
 
 On the "Courses" tab:
 ![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-05%20at%205.26.10%20PM.png)
-**Note:** The administration will then make the course public. The administration will also put the course in the right cohort(I will talk about "Cohorts" in a little while).
+**Note:** The administration will then make the course public. The administration will also put the course in the right cohort(I will talk about "Cohorts" in a little while). Till the course becomes public, the professor can find his/her course under "My Courses" tab of the "Courses" tab.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 A student can then go to the cohorts tab and find his/her school's course set up by the professor. To enroll, the student will have to put in the password provided by the professor. 
 ![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-06%20at%201.47.02%20AM.png)
