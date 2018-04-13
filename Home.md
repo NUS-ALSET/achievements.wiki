@@ -26,9 +26,11 @@ Open http://localhost:3000 to view it in the browser.
 Head on to the courses tab from the side drawer
 
 On the "Courses" tab:
-![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-05%20at%205.26.10%20PM.png)
+![](https://github.com/NUS-ALSET/achievements/blob/3fc57a9bb1ca115d3024ff71e967493051a4c87a/Images/Screen%20Shot%202018-04-13%20at%204.58.21%20PM.png)
 **Note:** The administration will then make the course public. The administration will also put the course in the right cohort(I will talk about "Cohorts" in a little while). Till the course becomes public, the professor can find his/her course under "My Courses" tab of the "Courses" tab.
-
+![](https://github.com/NUS-ALSET/achievements/blob/3fc57a9bb1ca115d3024ff71e967493051a4c87a/Images/Screen%20Shot%202018-04-13%20at%204.58.37%20PM.png)
+Go ahead and "view" the Course and edit it from "Edit" tab inside.
+You can add assignments and edit them from the edit tab.
 
 
 
