@@ -34,7 +34,7 @@ Assignments that the application currently supports:
 3. Complete Code Combat level/number of levels.
 4. Problems on a Path.
 
-Add Assignments, share the deep link(Link to your course from the URL bar) with your students and they can go right ahead and solve the problem.
+Add Assignments, share the deep link(Link to your course from the URL bar) with your students and they can go right ahead and solve the assignments. 
 
 
 
