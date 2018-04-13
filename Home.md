@@ -1,5 +1,5 @@
 # Welcome to the achievements wiki!
-## How to set-up and get the app working on your local system:
+## How to set-up and get the app working on your local system(for developers):
 1. Clone the achievements repo. 
 `git clone https://github.com/NUS-ALSET/achievements.git`
 2. cd to 'achievements'.
@@ -10,12 +10,20 @@
 Runs the app in the development mode.
 Open http://localhost:3000 to view it in the browser.
 
-## Working features:
-Login:
+## For Teachers - Working features:
+
+
+
+
+
+### 1. Login:
 ![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-02-26%20at%204.36.53%20PM.png)
 
-Side drawer:
+### 2. Side drawer:
 ![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-02-26%20at%204.22.39%20PM.png)
+
+### 3. Add a new Course to enroll your class:
+Head on to the courses tab from the side drawer
 
 There are cohorts like "2018 National Coding Championships - Junior", "2018 National Coding Championships - Senior", "2018 National Coding Championships - Primary" etc. An instructor can enroll their school to a Cohort. This is how to do it:
  
