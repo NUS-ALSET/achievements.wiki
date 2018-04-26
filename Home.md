@@ -17,6 +17,8 @@ Open http://localhost:3000 to view it in the browser.
 ### 2. Side drawer:
 ![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-02-26%20at%204.22.39%20PM.png)
 
+
+### Teachers can get students to enroll in the class and therefore track progress. Or students can solve available public Paths(Topics with material to learn the topic) and learn and practice topics on their own. If students solve assignments for practice on Paths, teacher can only track the progress by assigning the assignment from Path to students in the course.
 ### 3. Add a new Course to enroll your class:
 Head on to the courses tab from the side drawer
 
@@ -63,7 +65,9 @@ The professor can choose to make answers of students visible to the rest of the 
 In the "Instructor's view" tab, the instructor can see the answers to the text-questions for all students and completion status for other question types. 
 ![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-19%20at%204.00.05%20PM.png)
 
-At this point, the project is a starter application with LTI and Google login that users can use to start new LTI Applications. The application can be integrated into Learning Management Systems like Moodle wherein the students/teachers are sent off to the external application (which is lti-starter) and they do not have to log in again. They are logged in using their Moodle credentials. 
+The project application supports LTI and Google login. The application can be integrated into Learning Management Systems like Moodle wherein the students/teachers are sent off to the external application (which is Achievements) and they do not have to log in again. They are logged in using their Moodle credentials. 
+An example of how to do this on IVLE.
+
 
 
 
