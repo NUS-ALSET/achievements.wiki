@@ -51,7 +51,7 @@ Add Assignments, share the deep link(Link to your course from the URL bar) with 
 
 
 
-A student can then go to the cohorts tab and find his/her school's course set up by the professor. To enroll, the student will have to put in the password provided by the professor. 
+A student can also go to the cohorts tab and find his/her school's course set up by the professor, instead of going directly by the deep link. To enroll, the student will have to put in the password provided by the professor. 
 ![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-06%20at%201.47.02%20AM.png)
 
 Once into the course, the students can then see the assignment problems and solve them. 
