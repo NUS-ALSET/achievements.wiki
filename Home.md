@@ -25,7 +25,9 @@ Head on to the courses tab from the side drawer
 
 On the "Courses" tab:
 ![](https://github.com/NUS-ALSET/achievements/blob/3fc57a9bb1ca115d3024ff71e967493051a4c87a/Images/Screen%20Shot%202018-04-13%20at%204.58.21%20PM.png)
-**Note:** The administration will then make the course public. The administration will also put the course in the right cohort(I will talk about "Cohorts" in a little while). Till the course becomes public, the professor can find his/her course under "My Courses" tab of the "Courses" tab.
+**Note:** The administration will then make the course public. But even a private course can be shared and accessed using the URL. Just share the URL with anyone you want to give access to.
+
+The administration will also put the course in the right cohort(I will talk about "Cohorts" in a little while). Till the course becomes public, the professor can find his/her course under "My Courses" tab of the "Courses" tab.
 ![](https://github.com/NUS-ALSET/achievements/blob/3fc57a9bb1ca115d3024ff71e967493051a4c87a/Images/Screen%20Shot%202018-04-13%20at%204.58.37%20PM.png)
 Go ahead and "view" the Course and edit it from "Edit" tab inside.
 You can Add assignments and edit them from the edit tab.
@@ -54,7 +56,7 @@ Add Assignments, share the deep link(Link to your course from the URL bar) with 
 
 
 
-A student can also go to the cohorts tab and find his/her school's course set up by the professor, instead of going directly by the deep link. To enroll, the student will have to put in the password provided by the professor. 
+A student can also go to the cohorts tab and find his/her school's course set up by the professor, instead of going directly by the deep link(Only if the course has been made public by the admin). To enroll, the student will have to put in the password provided by the professor. 
 ![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-06%20at%201.47.02%20AM.png)
 
 Once into the course, the students can then see the assignment problems and solve them. 
@@ -65,6 +67,12 @@ The professor can choose to make answers of students visible to the rest of the 
 
 In the "Instructor's view" tab, the instructor can see the answers to the text-questions for all students and completion status for other question types. 
 ![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-19%20at%204.00.05%20PM.png)
+
+### 4.Cohorts:
+Cohorts is a way of grouping courses together. Currently, the cohorts are ranked by number of participants in each course. Example cohorts are classes put into 2 cohorts- Junior schools in Singapore and Senior schools in Singapore. Ranked by the number of participants. So Junior schools are ranked against each opther and senior schools are ranked against each other, which is a fair seggregatiion.
+![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-06%20at%201.47.02%20AM.png)
+
+![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-04-26%20at%204.39.50%20PM.png)
 
 The project application supports LTI and Google login. The application can be integrated into Learning Management Systems like Moodle wherein the students/teachers are sent off to the external application (which is Achievements) and they do not have to log in again. They are logged in using their Moodle credentials. 
 An example of how to do this on IVLE:
