@@ -67,27 +67,11 @@ In the "Instructor's view" tab, the instructor can see the answers to the text-q
 ![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-19%20at%204.00.05%20PM.png)
 
 The project application supports LTI and Google login. The application can be integrated into Learning Management Systems like Moodle wherein the students/teachers are sent off to the external application (which is Achievements) and they do not have to log in again. They are logged in using their Moodle credentials. 
-An example of how to do this on IVLE.
+An example of how to do this on IVLE:
+Provide the IVLE admin with: 
+* URL: https://us-central1-lti-achievements.cloudfunctions.net/ltiLogin
+* Key: key
+* Secret: secret
 
-
-
-
-
-
-
-
-
-
-
-
-
-###########################################
-There are cohorts like "2018 National Coding Championships - Junior", "2018 National Coding Championships - Senior", "2018 National Coding Championships - Primary" etc. An instructor can enroll their school to a Cohort. This is how to do it:
- 
-
-
-
-
-When a professor wants to have students of his/her class participate in a championship, he/she will create a course on the application.
-To add a course:
-1.
+Then the admin will set up the add-on application and the link will show up under "Weblinks tab".
+The students can hit the link and get logged in with IVLE credentials.
