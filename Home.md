@@ -68,18 +68,20 @@ The professor can choose to make answers of students visible to the rest of the 
 In the "Instructor's view" tab, the instructor can see the answers to the text-questions for all students and completion status for other question types. 
 ![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-19%20at%204.00.05%20PM.png)
 
-### 4.Cohorts:
+### 4. Cohorts:
 Cohorts is a way of grouping courses together. Currently, the cohorts are ranked by number of participants in each course. Example cohorts are classes put into 2 cohorts- Junior schools in Singapore and Senior schools in Singapore. Ranked by the number of participants. So Junior schools are ranked against each opther and senior schools are ranked against each other, which is a fair seggregatiion.
 ![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-06%20at%201.47.02%20AM.png)
 
 ![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-04-26%20at%204.39.50%20PM.png)
 
-The project application supports LTI and Google login. The application can be integrated into Learning Management Systems like Moodle wherein the students/teachers are sent off to the external application (which is Achievements) and they do not have to log in again. They are logged in using their Moodle credentials. 
-An example of how to do this on IVLE:
-Provide the IVLE admin with: 
-* URL: https://us-central1-lti-achievements.cloudfunctions.net/ltiLogin
-* Key: key
-* Secret: secret
+## 5. Paths:
+Paths are a way to let students do self-paced learning of any topics available in Paths. Admin adds Paths. Private Paths can be added by anyone and admin can choose to make them public so that anyone can access them.
+Paths and courses are different in the sense that Paths are available for self-paced learning. Whereas, in courses, teachers make assignments, set deadlines and choose whom to give access to.
+The kind of Problems that can be assigned on a path are:
+1. Text
+2. Jupyter Notebook
+3. YouTube
+4. Game - In development, will be released soon.  
 
-Then the admin will set up the add-on application and the link will show up under "Weblinks tab".
-The students can hit the link and get logged in with IVLE credentials.
+## 6. Integration with Learning Management Systems(LMS):
+The project application supports LTI and Google login. The application can be integrated into Learning Management Systems like Moodle wherein the students/teachers are sent off to the external application (which is Achievements) and they do not have to log in again. They are logged in using their Moodle credentials. If you'd like to integrate the Achievements application with your LMS, you may contact A/Prof Christopher Boesch at [ALSET](http://nus.edu.sg/alset/) for further details on how to do that.
