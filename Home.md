@@ -83,5 +83,14 @@ The kind of Problems that can be assigned on a path are:
 3. YouTube
 4. Game - In development, will be released soon.  
 
-## 6. Integration with Learning Management Systems(LMS):
-The project application supports LTI and Google login. The application can be integrated into Learning Management Systems like Moodle wherein the students/teachers are sent off to the external application (which is Achievements) and they do not have to log in again. They are logged in using their Moodle credentials. If you'd like to integrate the Achievements application with your LMS, you may contact A/Prof Christopher Boesch at [ALSET](http://nus.edu.sg/alset/) for further details on how to do that.
+## 6. Integration with Learning Management Systems(LMS)-Moodle:
+The project application supports LTI and Google login. The application can be integrated into Learning Management Systems like Moodle wherein the students/teachers are sent off to the external application (which is Achievements) and they do not have to log in again. They are logged in using their Moodle credentials. Follow the instructions below to setup Achievements as an external tool into your moodle cloud website (Ensure you have a moodle cloud website. If not, go ahead and signup for free [here](https://moodlecloud.com/)).
+1. Add a new course if you do not have one.
+2. Go inside the course, and open settings drop-down from top right corner. Select "Turn editing on" from the drop down.
+3. Click on "Add an activity or resource" 
+4. Select "External tool" next.
+5. Configure the tool with the following details:
+   1. Tool URL: https://us-central1-lti-achievements.cloudfunctions.net/ltiLogin
+   2. consumer key: "AWESOME_CONSUMER_KEY"
+   3. secret: Mail admin at [ALSET](http://nus.edu.sg/alset/) to request for the secret.
+6. Save and Display the course.
