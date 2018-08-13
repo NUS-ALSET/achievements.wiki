@@ -1,6 +1,12 @@
 ### User Manual
-* [Manual](https://github.com/NUS-ALSET/achievements/wiki/User-Manual) - Basic usage of this app
+* [User Manual](https://github.com/NUS-ALSET/achievements/wiki/User-Manual)
 
 ### Developer Guide
-* Page 1 - test
-* Page 2 - test test
+* [Part 0 - Testing](https://github.com)
+* [Part 1 - React](https://github.com)
+* [Part 2 - Redux](https://github.com)
+* [Part 3 - Firebase](https://github.com)
+* [Part 4 - Deployment](https://github.com)
+* [Part 5 - Travis CI](https://github.com)
+* [Part 6 - LTI](https://github.com)
+* [Part 7 - Node and webpack](https://github.com)
