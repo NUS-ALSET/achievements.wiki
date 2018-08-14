@@ -104,15 +104,3 @@ For more discussion see this StackOverflow page [link](https://stackoverflow.com
 
 `<Fragment>` is from React official library. We can use `<Fragment>` or `<React.Fragment>` to wrap multiple elements, since “Adjacent JSX elements must be wrapped in an enclosing tag”, instead of keep using `<div></div>`. 
 
-
-
-## How to set-up and get the app working on your local system(for developers):
-1. Clone the achievements repo. 
-`git clone https://github.com/NUS-ALSET/achievements.git`
-2. cd to 'achievements'.
-3. Make sure you have yarn installed on your system. (For Mac: `brew install yarn`)
-4. cd achievements/function. Run 
-`yarn`
-5. cd achievements/. Run: `yarn` and then `yarn start`.
-Runs the app in the development mode.
-Open http://localhost:3000 to view it in the browser.
