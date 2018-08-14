@@ -1,5 +1,5 @@
 ***
-# NUS ALSET Achievements Wiki
+# NUS ALSET Achievements Wiki :star: 
 
 This Wiki houses the documentations for both the users and developers. It is divided into two parts:
 - [User Manual]() - For teachers/students
