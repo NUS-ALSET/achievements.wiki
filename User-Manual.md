@@ -11,10 +11,13 @@ A side drawer to navigate the app.
 ![SideDrawer](https://github.com/FeynmanDNA/achievements/blob/WikiandReadME/wiki_images/UserManual/wiki_user_manual_side_drawer.png)
 
 ***
-# Courses and Paths
+# Courses and Paths :ocean: 
 
-Teachers can get students to enroll in the courses and therefore track progress. Or students can solve available public Paths and learn and practice topics on their own. If students solve assignments for practice on Paths, teacher can only track the progress by assigning the assignment from Path to students in the course.
+**Courses** are where teachers and students get together to complete a learning course. Teachers can get students to enroll in the courses and therefore track progress. In Courses, instructors can add Assignments, Solutions to Assignments, and plan various education activities.
 
+**Paths** are lists of education activities that Courses utilize. There are also public Paths where any user can learn and practice topics on their own.
+
+Paths and courses are different in the sense that Paths are available for self-paced learning. Whereas, in courses, teachers make assignments, set deadlines and choose whom to give access to.
 ***
 
 ## 3. Add a new Course to enroll your class :school_satchel: :
@@ -79,7 +82,7 @@ Senior schools cohort example:
 
 ***
 
-## 5. Paths:
+## 5. Paths :muscle: :
 Paths are a way to let students do self-paced learning of any topics available in Paths. Admin adds Paths. Private Paths can be added by anyone and admin can choose to make them public so that anyone can access them.
 Paths and courses are different in the sense that Paths are available for self-paced learning. Whereas, in courses, teachers make assignments, set deadlines and choose whom to give access to.
 The kind of Problems that can be assigned on a path are:
@@ -87,6 +90,8 @@ The kind of Problems that can be assigned on a path are:
 2. Jupyter Notebook
 3. YouTube
 4. Game - In development, will be released soon.  
+
+***
 
 ## 6. Integration with Learning Management Systems(LMS)-Moodle:
 The project application supports LTI and Google login. The application can be integrated into Learning Management Systems like Moodle wherein the students/teachers are sent off to the external application (which is Achievements) and they do not have to log in again. They are logged in using their Moodle credentials. Follow the instructions below to setup Achievements as an external tool into your moodle cloud website (Ensure you have a moodle cloud website. If not, go ahead and signup for free [here](https://moodlecloud.com/)).
