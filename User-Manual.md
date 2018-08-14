@@ -11,8 +11,9 @@ A side drawer to navigate the app.
 ![SideDrawer](https://github.com/FeynmanDNA/achievements/blob/WikiandReadME/wiki_images/UserManual/wiki_user_manual_side_drawer.png)
 
 ***
-## 
-Teachers can get students to enroll in the class and therefore track progress. Or students can solve available public Paths(Topics with material to learn the topic) and learn and practice topics on their own. If students solve assignments for practice on Paths, teacher can only track the progress by assigning the assignment from Path to students in the course.
+# Courses and Paths
+
+Teachers can get students to enroll in the courses and therefore track progress. Or students can solve available public Paths and learn and practice topics on their own. If students solve assignments for practice on Paths, teacher can only track the progress by assigning the assignment from Path to students in the course.
 
 ***
 
