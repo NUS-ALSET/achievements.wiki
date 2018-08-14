@@ -5,6 +5,7 @@
 * [User Manual](https://github.com/NUS-ALSET/achievements/wiki/User-Manual)
 
 ### Developer Guide
+* [Get Started with Development](https://github.com/NUS-ALSET/achievements/wiki/Get-Started-With-Development)
 * [Part 0 - Testing](https://github.com)
 * [Part 1 - React](https://github.com)
 * [Part 2 - Redux](https://github.com)
