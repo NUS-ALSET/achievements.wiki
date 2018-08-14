@@ -55,6 +55,7 @@ Users can also go to the **Cohorts** tab and find their courses set up by the te
 
 ![EnrolListCohort](https://github.com/FeynmanDNA/achievements/blob/WikiandReadME/wiki_images/UserManual/wiki_user_manual_gotoCohorts1.png)
 
+### Solve Assignments
 Once into the course, the students can then see the assignment problems and solve them :memo: . 
 ![SolveAssignment](https://github.com/FeynmanDNA/achievements/blob/WikiandReadME/wiki_images/UserManual/wiki_user_manual_solveAssignment.png)
 
@@ -75,7 +76,7 @@ In the "Instructor's view" tab, the instructor can see the answers to the text-q
 Cohorts is a way of grouping courses together. Currently, the cohorts are ranked by number of participants in each course. Example cohorts are classes put into 2 cohorts- _Junior schools in Singapore_ and _Senior schools in Singapore_. Ranked by the number of participants. So Junior schools are ranked against each other and senior schools are ranked against each other:.
 
 Junior schools cohort example:
-![Cohort1](https://github.com/FeynmanDNA/achievements/WikiandReadME/master/wiki_images/UserManual/wiki_user_manual_gotoCohorts1.png)
+![Cohort1](https://github.com/FeynmanDNA/achievements/blob//WikiandReadME/wiki_images/UserManual/wiki_user_manual_gotoCohorts1.png)
 
 Senior schools cohort example:
 ![Cohort2](https://github.com/FeynmanDNA/achievements/blob/WikiandReadME/wiki_images/UserManual/wiki_user_manual_gotoCohorts2.png)
