@@ -4,11 +4,11 @@
 
 2. Redux is essentially a data management tool. React's design is to break down an app to many smaller components, but when these components need to interact with each other like passing data, the data flow can get quite messy. With Redux, all the data to be monitored are stored in a **Store**, and data management becomes more straight-forward. See this picture below from [link](https://medium.com/@mohandere/integrating-create-react-app-redux-react-router-redux-observable-bootstrap-altogether-216db97e89a3):
 
-![reduxState](https://github.com/FeynmanDNA/achievements/blob/kyWiki/wiki_images/wiki_redux_reduxstateimg.jpeg)
+![reduxState](https://github.com/NUS-ALSET/achievements/blob/master/wiki_images/DevGuide/wiki_redux_reduxstateimg.jpeg)
 
 3. The workflow of Redux is summarized in this picture from [link](https://medium.freecodecamp.org/how-to-model-the-behavior-of-redux-apps-using-statecharts-5e342aad8f66), note the end-result is **`UI = render(data)`**, and the *data/states* are managed by Redux's store:
 
-![reduxWorkFlow](https://github.com/FeynmanDNA/achievements/blob/kyWiki/wiki_images/wiki_redux_reduxworkflow.jpeg)
+![reduxWorkFlow](https://github.com/NUS-ALSET/achievements/blob/master/wiki_images/DevGuide/wiki_redux_reduxworkflow.jpeg)
 
  
 **Q: What are the three design principles of Redux?**
@@ -33,7 +33,7 @@ The **state mutations in your app need to be described as a pure function** that
 
 Inside any Redux application, there is one particular function that takes the state of the whole application and the action being dispatched and returns the next state of the whole application. **It is important that it does not modify the state given to it. It has to be pure, so it has to return a new object.**
 
-![reduxstoreandaction](https://github.com/FeynmanDNA/achievements/blob/kyWiki/wiki_images/wiki_redux_reduxstoreandaction.png)
+![reduxstoreandaction](https://github.com/NUS-ALSET/achievements/blob/master/wiki_images/DevGuide/wiki_redux_reduxstoreandaction.png)
 
 picture from [link](http://arqex.com/1087/using-redux-devtools-without-redux)
 
@@ -88,7 +88,7 @@ Similarly, in Redux's reducer: **`(state, action) => newAccumulatedState`**.
 
 **Q: When does Redux need middleware? And what is Redux middleware?**
 
-![ReduxMiddleware](https://github.com/FeynmanDNA/achievements/blob/kyWiki/wiki_images/wiki_redux_middlewareflow.jpeg) *[img source](https://medium.com/innovatube/redux-th%E1%BA%ADt-l%C3%A0-%C4%91%C6%A1n-gi%E1%BA%A3n-ph%E1%BA%A7n-cu%E1%BB%91i-4155b1cfed03)*
+![ReduxMiddleware](https://github.com/NUS-ALSET/achievements/blob/master/wiki_images/DevGuide/wiki_redux_middlewareflow.jpeg) *[img source](https://medium.com/innovatube/redux-th%E1%BA%ADt-l%C3%A0-%C4%91%C6%A1n-gi%E1%BA%A3n-ph%E1%BA%A7n-cu%E1%BB%91i-4155b1cfed03)*
 
 Redux without any other third-party libraries is unable to deal with asynchronous actions, for example. So when we need to fetch ajax data we have to use middleware. According to redux official [docs](https://redux.js.org/advanced/middleware):
 > provides a **third-party extension** point between dispatching an action, and the moment it reaches the reducer. **People use Redux middleware for logging, crash reporting, talking to an asynchronous API, routing, and more**.
