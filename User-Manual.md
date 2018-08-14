@@ -14,6 +14,8 @@ A side drawer to navigate the app.
 ## 
 Teachers can get students to enroll in the class and therefore track progress. Or students can solve available public Paths(Topics with material to learn the topic) and learn and practice topics on their own. If students solve assignments for practice on Paths, teacher can only track the progress by assigning the assignment from Path to students in the course.
 
+***
+
 ## 3. Add a new Course to enroll your class :school_satchel: :
 Click on the **Courses** tab from the side drawer.
 
@@ -44,23 +46,37 @@ Assignments that the application currently supports:
 ### Assignment Link
 Add Assignments, share the deep link(Link to your course from the URL bar) with your students and they can go right ahead and solve the assignments.
 
-A student can also go to the cohorts tab and find his/her school's course set up by the professor, instead of going directly by the deep link(Only if the course has been made public by the admin). To enroll, the student will have to put in the password provided by the professor. 
-![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-06%20at%201.47.02%20AM.png)
+### Direct Enrol to Assignments
+Users can also go to the **Cohorts** tab and find their courses set up by the teachers, instead of going directly by the deep link(Only if the course has been made public by the admin). To enroll, the student will have to put in the password provided by the teacher. 
 
-Once into the course, the students can then see the assignment problems and solve them. 
-![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-06%20at%201.49.48%20AM.png)
+![EnrolListCohort](https://github.com/FeynmanDNA/achievements/blob/WikiandReadME/wiki_images/UserManual/wiki_user_manual_gotoCohorts1.png)
 
-The professor can choose to make answers of students visible to the rest of the students. Here is what a professor sees when inside his/her course. Notice how it is unlike the screenshot above, which students of course see, the "Edit" tab and the "Instructor View" tab are missing from the students' view.
-![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-19%20at%204.00.21%20PM.png)
+Once into the course, the students can then see the assignment problems and solve them :memo: . 
+![SolveAssignment](https://github.com/FeynmanDNA/achievements/blob/WikiandReadME/wiki_images/UserManual/wiki_user_manual_solveAssignment.png)
 
-In the "Instructor's view" tab, the instructor can see the answers to the text-questions for all students and completion status for other question types. 
-![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-19%20at%204.00.05%20PM.png)
+### Assignment Answers :bulb: 
 
-### 4. Cohorts:
-Cohorts is a way of grouping courses together. Currently, the cohorts are ranked by number of participants in each course. Example cohorts are classes put into 2 cohorts- Junior schools in Singapore and Senior schools in Singapore. Ranked by the number of participants. So Junior schools are ranked against each opther and senior schools are ranked against each other, which is a fair seggregatiion.
-![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-06%20at%201.47.02%20AM.png)
+Teachers can choose to make answers of students visible to the rest of the students. Here is what a teacher sees when inside the course. Notice teachers and students see different interface of the webpage.
 
-![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-04-26%20at%204.39.50%20PM.png)
+![SolutionVisible](https://github.com/FeynmanDNA/achievements/blob/WikiandReadME/wiki_images/UserManual/wiki_user_manual_instructorViewSetVisible.png)
+
+In the "Instructor's view" tab, the instructor can see the answers to the text-questions for all students and completion status for other question types.
+ 
+![InstructorView](https://github.com/FeynmanDNA/achievements/blob/WikiandReadME/wiki_images/UserManual/wiki_user_manual_instructorViewStatus.png)
+
+***
+
+## 4. Cohorts :man_student: :woman_student: :
+
+Cohorts is a way of grouping courses together. Currently, the cohorts are ranked by number of participants in each course. Example cohorts are classes put into 2 cohorts- _Junior schools in Singapore_ and _Senior schools in Singapore_. Ranked by the number of participants. So Junior schools are ranked against each other and senior schools are ranked against each other:.
+
+Junior schools cohort example:
+![Cohort1](https://github.com/FeynmanDNA/achievements/WikiandReadME/master/wiki_images/UserManual/wiki_user_manual_gotoCohorts1.png)
+
+Senior schools cohort example:
+![Cohort2](https://github.com/FeynmanDNA/achievements/blob/WikiandReadME/wiki_images/UserManual/wiki_user_manual_gotoCohorts2.png)
+
+***
 
 ## 5. Paths:
 Paths are a way to let students do self-paced learning of any topics available in Paths. Admin adds Paths. Private Paths can be added by anyone and admin can choose to make them public so that anyone can access them.
