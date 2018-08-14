@@ -1,4 +1,4 @@
-![NUS-ALSET](https://cpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/c/7937/files/2018/02/ALSET-NUS-Header-2ncmvws.png)
+![NUS-ALSET](https://github.com/FeynmanDNA/achievements/blob/WikiandReadME/wiki_images/ALSET-NUS-Header-min.png)
 ***
 # NUS ALSET Achievements Wiki :star: 
 
