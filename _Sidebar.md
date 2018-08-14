@@ -1,3 +1,6 @@
+### Wiki Home
+* [Home](https://github.com/NUS-ALSET/achievements/wiki)
+
 ### User Manual
 * [User Manual](https://github.com/NUS-ALSET/achievements/wiki/User-Manual)
 
