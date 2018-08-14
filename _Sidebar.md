@@ -13,4 +13,4 @@
 * [Part 4 - Deployment](https://github.com)
 * [Part 5 - Travis CI](https://github.com)
 * [Part 6 - LTI](https://github.com)
-* [Part 7 - Node and webpack](https://github.com)
+* [Part 7 - Node and webpack](https://github.com/NUS-ALSET/achievements/wiki/Part-7:-Node-and-Webpack)
