@@ -3,12 +3,12 @@
 ## 1. Login :key: :
 You can log in with your Google account. Many of the contents of this app needs a logged in user to view.
 
-![LoginWithGoogle](https://github.com/NUS-ALSET/achievements/blob/master/wiki_images/UserManual/wiki_user_manual_loginGoogle.png)
+![LoginWithGoogle](https://github.com/FeynmanDNA/achievements/blob/WikiandReadME/wiki_images/UserManual/wiki_user_manual_loginGoogle.png)
 ***
 
 ## 2. Side drawer :
 A side drawer to navigate the app.
-![SideDrawer](https://github.com/NUS-ALSET/achievements/blob/master/wiki_images/UserManual/wiki_user_manual_side_drawer.png)
+![SideDrawer](https://github.com/FeynmanDNA/achievements/blob/WikiandReadME/wiki_images/UserManual/wiki_user_manual_side_drawer.png)
 
 ***
 ## 
@@ -18,40 +18,31 @@ Teachers can get students to enroll in the class and therefore track progress. O
 Click on the **Courses** tab from the side drawer.
 
 On the "Courses" tab:
-![OpenCoursesTab](https://github.com/NUS-ALSET/achievements/blob/master/wiki_images/UserManual/wiki_user_manual_courses.png)
+![OpenCoursesTab](https://github.com/FeynmanDNA/achievements/blob/WikiandReadME/wiki_images/UserManual/wiki_user_manual_courses.png)
 
-**Note:** The course can be public or private. But even a private course can be shared and accessed using the URL. Just share the URL with anyone you want to give access to.
+### Share the Courses through URL
+The course can be public or private. But even a private course can be shared and accessed using the URL. Just share the URL with anyone you want to give access to.
 
-The administration will also put the course in the right cohort(I will talk about "Cohorts" in a little while). Till the course becomes public, the professor can find his/her course under "My Courses" tab of the "Courses" tab.
+Users can find their courses under "My Courses" tab of the "Courses" tab.
 
-![](https://github.com/NUS-ALSET/achievements/blob/master/wiki_images/UserManual/wiki_user_manual_mycourses.png)
+![MyCourses](https://github.com/FeynmanDNA/achievements/blob/WikiandReadME/wiki_images/UserManual/wiki_user_manual_mycourses.png)
 
-Go ahead and "view" the Course and edit it from "Edit" tab inside.
-You can Add assignments and edit them from the edit tab.
-![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-04-13%20at%205.24.41%20PM.png)
-![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-04-13%20at%205.29.39%20PM.png)
+Go ahead and view the Course by clicking **VIEW** and edit it from **EDIT** tab.
+
+### Add assignments in Courses
+You can Add assignments and edit them after clicking VIEW button.
+![coursesAssignment1](https://github.com/FeynmanDNA/achievements/blob/WikiandReadME/wiki_images/UserManual/wiki_user_manual_addAssignment.png)
+![coursesAssignment2](https://github.com/FeynmanDNA/achievements/blob/WikiandReadME/wiki_images/UserManual/wiki_user_manual_addAssignmentPopup.png)
+
+### Supported Assignment Types
 Assignments that the application currently supports:
-1. Text - Takes in small text answers.
-2. Enter Code Combat Profile.
-3. Complete Code Combat level/number of levels.
-4. Problems on a Path.
+* Text - Takes in small text answers.
+* Enter Code Combat Profile.
+* Complete Code Combat level/number of levels.
+* Problems on a Path.
 
-Add Assignments, share the deep link(Link to your course from the URL bar) with your students and they can go right ahead and solve the assignments. 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+### Assignment Link
+Add Assignments, share the deep link(Link to your course from the URL bar) with your students and they can go right ahead and solve the assignments.
 
 A student can also go to the cohorts tab and find his/her school's course set up by the professor, instead of going directly by the deep link(Only if the course has been made public by the admin). To enroll, the student will have to put in the password provided by the professor. 
 ![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-03-06%20at%201.47.02%20AM.png)
