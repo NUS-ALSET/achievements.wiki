@@ -1,4 +1,4 @@
-![NUS-ALSET](https://github.com/FeynmanDNA/achievements/blob/WikiandReadME/wiki_images/ALSET-NUS-Header-min.png)
+![NUS-ALSET](https://github.com/NUS-ALSET/achievements/blob/master/wiki_images/ALSET-NUS-Header-min.png)
 ***
 # NUS ALSET Achievements Wiki :star: 
 
