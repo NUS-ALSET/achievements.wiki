@@ -1,34 +1,31 @@
-# Welcome to the achievements wiki!
-## How to set-up and get the app working on your local system(for developers):
-1. Clone the achievements repo. 
-`git clone https://github.com/NUS-ALSET/achievements.git`
-2. cd to 'achievements'.
-3. Make sure you have yarn installed on your system. (For Mac: `brew install yarn`)
-4. cd achievements/function. Run 
-`yarn`
-5. cd achievements/. Run: `yarn` and then `yarn start`.
-Runs the app in the development mode.
-Open http://localhost:3000 to view it in the browser.
+# Get Started with Achievements :tada: 
+***
+## 1. Login :key: :
+You can log in with your Google account. Many of the contents of this app needs a logged in user to view.
 
-## For Teachers - Working features:
-### 1. Login:
-![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-02-26%20at%204.36.53%20PM.png)
+![LoginWithGoogle](https://github.com/NUS-ALSET/achievements/blob/master/wiki_images/UserManual/wiki_user_manual_loginGoogle.png)
+***
 
-### 2. Side drawer:
-![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-02-26%20at%204.22.39%20PM.png)
+## 2. Side drawer :
+A side drawer to navigate the app.
+![SideDrawer](https://github.com/NUS-ALSET/achievements/blob/master/wiki_images/UserManual/wiki_user_manual_side_drawer.png)
 
-
-### Note:
+***
+## 
 Teachers can get students to enroll in the class and therefore track progress. Or students can solve available public Paths(Topics with material to learn the topic) and learn and practice topics on their own. If students solve assignments for practice on Paths, teacher can only track the progress by assigning the assignment from Path to students in the course.
-### 3. Add a new Course to enroll your class:
-Head on to the courses tab from the side drawer
+
+## 3. Add a new Course to enroll your class :school_satchel: :
+Click on the **Courses** tab from the side drawer.
 
 On the "Courses" tab:
-![](https://github.com/NUS-ALSET/achievements/blob/3fc57a9bb1ca115d3024ff71e967493051a4c87a/Images/Screen%20Shot%202018-04-13%20at%204.58.21%20PM.png)
-**Note:** The administration will then make the course public. But even a private course can be shared and accessed using the URL. Just share the URL with anyone you want to give access to.
+![OpenCoursesTab](https://github.com/NUS-ALSET/achievements/blob/master/wiki_images/UserManual/wiki_user_manual_courses.png)
+
+**Note:** The course can be public or private. But even a private course can be shared and accessed using the URL. Just share the URL with anyone you want to give access to.
 
 The administration will also put the course in the right cohort(I will talk about "Cohorts" in a little while). Till the course becomes public, the professor can find his/her course under "My Courses" tab of the "Courses" tab.
-![](https://github.com/NUS-ALSET/achievements/blob/3fc57a9bb1ca115d3024ff71e967493051a4c87a/Images/Screen%20Shot%202018-04-13%20at%204.58.37%20PM.png)
+
+![](https://github.com/NUS-ALSET/achievements/blob/master/wiki_images/UserManual/wiki_user_manual_mycourses.png)
+
 Go ahead and "view" the Course and edit it from "Edit" tab inside.
 You can Add assignments and edit them from the edit tab.
 ![](https://github.com/NUS-ALSET/achievements/blob/master/Images/Screen%20Shot%202018-04-13%20at%205.24.41%20PM.png)
