@@ -247,6 +247,11 @@ firebase deploy without project option takes this value from `.firebaserc` (http
 
 If you use existing firebase project then you need only `npm|yarn start`
 
-***
+**Q: What is the /scripts folder's “prepare-deployment.sh” shell script doing in this app?**
+
+This is related to the `.travis.yml`’s workflow to do stuff before deploy. The functions require a separate npm install. The functions folder is handled as a separate node project with its own modules. I believe Google deploys these functions separately to Google Cloud. 
+
 **Q: Is Firebase implementing a socket connection under the hood? If so, how do we disconnect/connect to the socket?**
+
+Yes. Firebase uses socket connection with the `.on()` function. You can choose to use other functions to switch to getting all the data once when load. But `.on()` listens for the real-time changes in the app.
 
