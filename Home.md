@@ -3,8 +3,8 @@
 # NUS ALSET Achievements Wiki :star: 
 
 This Wiki houses the documentations for both the users and developers. It is divided into two parts:
-- [User Manual]() - For teachers/students
-- [Developer Guide]() - For developers
+- [User Manual](https://github.com/NUS-ALSET/achievements/wiki/User-Manual) - For teachers/students
+- [Developer Guide](https://github.com/NUS-ALSET/achievements/wiki/Get-Started-With-Development) - For developers
 
 The **User Manual** includes information on how to get started with using this web-app, either as a teacher or a student. You are always welcome to feedback usage bugs or suggest new features to make this app even better.
 
