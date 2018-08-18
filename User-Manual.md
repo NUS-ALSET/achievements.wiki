@@ -20,7 +20,20 @@ A side drawer to navigate the app.
 Paths and courses are different in the sense that Paths are available for self-paced learning. Whereas, in courses, teachers make assignments, set deadlines and choose whom to give access to.
 ***
 
-## 3. Add a new Course to enroll your class :school_satchel: :
+## 3. Paths :muscle: :
+Paths are a way to let students do self-paced learning of any topics available in Paths. Admin adds Paths. Private Paths can be added by anyone and admin can choose to make them public so that anyone can access them.
+Paths and courses are different in the sense that Paths are available for self-paced learning. Whereas, in courses, teachers make assignments, set deadlines and choose whom to give access to.
+The kind of Problems that can be assigned on a path are:
+1. Text
+2. Jupyter Notebook
+3. YouTube
+4. Game - In development, will be released soon.
+
+![JupyterNotebookPath](https://github.com/FeynmanDNA/achievements/blob/WikiandReadME/wiki_images/UserManual/wiki_user_manual_JupyterPath.png)
+
+***
+
+## 4. Add a new Course to enroll your class :school_satchel: :
 Click on the **Courses** tab from the side drawer.
 
 On the "Courses" tab:
@@ -71,7 +84,7 @@ In the "Instructor's view" tab, the instructor can see the answers to the text-q
 
 ***
 
-## 4. Cohorts :man_student: :woman_student: :
+## 5. Cohorts :man_student: :woman_student: :
 
 Cohorts is a way of grouping courses together. Currently, the cohorts are ranked by number of participants in each course. Example cohorts are classes put into 2 cohorts- _Junior schools in Singapore_ and _Senior schools in Singapore_. Ranked by the number of participants. So Junior schools are ranked against each other and senior schools are ranked against each other:.
 
@@ -80,17 +93,6 @@ Junior schools cohort example:
 
 Senior schools cohort example:
 ![Cohort2](https://github.com/FeynmanDNA/achievements/blob/WikiandReadME/wiki_images/UserManual/wiki_user_manual_gotoCohorts2.png)
-
-***
-
-## 5. Paths :muscle: :
-Paths are a way to let students do self-paced learning of any topics available in Paths. Admin adds Paths. Private Paths can be added by anyone and admin can choose to make them public so that anyone can access them.
-Paths and courses are different in the sense that Paths are available for self-paced learning. Whereas, in courses, teachers make assignments, set deadlines and choose whom to give access to.
-The kind of Problems that can be assigned on a path are:
-1. Text
-2. Jupyter Notebook
-3. YouTube
-4. Game - In development, will be released soon.  
 
 ***
 
