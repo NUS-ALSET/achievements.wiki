@@ -3,6 +3,7 @@
 
 ### User Manual
 * [User Manual](https://github.com/NUS-ALSET/achievements/wiki/User-Manual)
+* [Game Activities](https://github.com/NUS-ALSET/achievements/wiki/[Paths]---Game-Activities)
 
 ### Developer Guide
 * [Get Started with Development](https://github.com/NUS-ALSET/achievements/wiki/Get-Started-With-Development)
