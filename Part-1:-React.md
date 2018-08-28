@@ -33,7 +33,6 @@ The most fundamental building block of React is **React Element**. JSX and `Reac
 ├── assets (static files)
 ├── components (presentational components)
 ├── containers (stateful components)
-├── includes (for git submodules in future versions)
 └── services (interaction with backend)
 ```
 **Q: What is the difference between components in `/src/components` and in `/src/containers`?**
