@@ -46,7 +46,7 @@ Runs mocha tests for services and sagas
 Runs mocha tests with coverage report
 
 ## Firebase functions
-Go to [functions readme](/functions/README.md)
+Go to [functions readme](https://github.com/NUS-ALSET/achievements/blob/master/functions/README.md)
 
 ## Changing Firebase project
 There are 3 project-related points:
