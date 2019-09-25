@@ -15,3 +15,4 @@
 * [Part 5 - Travis CI](https://github.com/NUS-ALSET/achievements/wiki/Part-5:-Travis-CI)
 * [Part 6 - LTI](https://github.com/NUS-ALSET/achievements/wiki/Part-6:-LTI)
 * [Part 7 - Node and webpack](https://github.com/NUS-ALSET/achievements/wiki/Part-7:-Node-and-Webpack)
+* [Custom Activity POST API](https://github.com/NUS-ALSET/achievements/wiki/Achievements-POST-API-for-Custom-Activities)
